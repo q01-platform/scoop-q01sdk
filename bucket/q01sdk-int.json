@@ -6,11 +6,11 @@
   "architecture": {
     "64bit": {
       "url": "https://sdk.q01.io/q01sdk/int/1.42.0/q01sdk-windows-amd64.zip",
-      "hash": "bd2167528e345b8538dfdcea6665d93d788d1fc694297d6bdce7a80cdeed9b4f"
+      "hash": "1b3e304d8abb81d508bbfb3c568807fcb2c21f0fe0e6d872a735d70c6e7e2b40"
     },
     "arm64": {
       "url": "https://sdk.q01.io/q01sdk/int/1.42.0/q01sdk-windows-arm64.zip",
-      "hash": "fd29db1b66d3323f9386b6c5c44ee6d3e5ea56cd87cf35f5381acacf499d097e"
+      "hash": "11c34c8e46b0afed8b4a3fdf9d8b0ae8ac68180306ac9a41d9952ba5b7fc644e"
     }
   },
   "bin": [
