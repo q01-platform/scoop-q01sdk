@@ -1,16 +1,16 @@
 {
-  "version": "1.43.0",
+  "version": "1.45.0",
   "description": "Q01 Platform SDK CLI",
   "homepage": "https://app.q01.io",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://sdk.q01.io/q01sdk/prod/1.43.0/q01sdk-windows-amd64.zip",
-      "hash": "ae55b251a0abad981a0bda03bfe9da3f7ff1b3e772594982f25263a1c62097d6"
+      "url": "https://sdk.q01.io/q01sdk/prod/1.45.0/q01sdk-windows-amd64.zip",
+      "hash": "199579f48c6d10693d1b7edf80c00ae545bd68e795636e4b5417341220cb41d1"
     },
     "arm64": {
-      "url": "https://sdk.q01.io/q01sdk/prod/1.43.0/q01sdk-windows-arm64.zip",
-      "hash": "df92bba7115d390b46f16ae56c7128e8161d06ed58c446f361105b18c812621f"
+      "url": "https://sdk.q01.io/q01sdk/prod/1.45.0/q01sdk-windows-arm64.zip",
+      "hash": "0c102c0d489082421b49d6cc9e745afaa44d36c1c966dbe3cdc76c4b006cd672"
     }
   },
   "bin": "q01sdk.exe",
